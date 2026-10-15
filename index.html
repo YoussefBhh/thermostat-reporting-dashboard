@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns"></script>
+  <script src="code.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Emmet</title>
+  <link rel="stylesheet" href="style.css" />
+</head> 
+
+
+
+<body>
+    <div class="page">
+    <div class="top">
+      <div class="printSelection">
+        <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        <a href="https://www.edf.fr/" target="_blank"><img src="edf.png" alt="Logo" class="logo"></a>
+      </div>  
+        <div class="title1">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>
+        </div> 
+        <div class="title2">
+            <h2>TARN HABITAT</h2>
+        </div>
+        <label class="switch">
+            <input type="checkbox" id="darkModeToggle">
+            <span class="slider"></span>
+        </label>
+        <div class="title3">
+            <h1 id="semaine"  onclick="typeS('semaine')"></h1>
+            <img src="bigbox.png" class="bigthingy" alt="none">
+        </div>
+
+      </div>  
+        <div class="footer">
+          <div class="bluerect"></div>
+          <div class="greenrect"></div>
+          <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        </div>  
+      </div>
+    </div>
+    
+    
+    <section id="recap">
+      <div class="printSelection">
+        <div class="header" id="b1">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>   
+          <h3>Recapitulatif général</h3>
+          <div class="greenLitRec"></div>
+        </div>
+        <section class="smallboxes">
+        <section id="blue">
+        <div class="box">
+            <h3 class="label">logements engagés</h3>
+            <p class="value" id="logEngagés"  onclick="typeN('logEngagés')"></p>
+
+        </div>
+        <div class="box">
+            <h3 class="label">logements visités</h3>
+            <p class="value" id="logVisités"  onclick="typeN('logVisités')"></p>
+
+        </div>
+        <div class="box">
+            <h3 class="label">Logement à visiter</h3>
+            <p class="value" id="logAVisiter" onclick="typeN('logAVisiter')"></p> 
+
+        </div>   
+        </section>
+        <section id="green">
+        <div class="box">
+            <h3 class="label">Logements compatibles</h3>
+            <p class="value" id="logCompatibles" onclick="typeN('logCompatibles')"></p>
+
+        </div>    
+        <div class="box">
+            <h3 class="label">Logements équipés</h3>
+            <p class="value" id="logEquipés" onclick="typeN('logEquipés')"></p>
+
+        </div>
+        <div class="box">
+            <h3 class="label">logements à équiper</h3>
+            <p class="value" id="logAEquiper" onclick="typeN('logAEquiper')"></p>
+
+        </div>
+        </section>
+        <section id="red">
+         <div class="box">
+            <h3 class="label">Refus Locataire</h3>
+            <p class="value" id="refusLocataire" onclick="typeN('refusLocataire')"></p>
+
+        </div>
+         <div class="box">
+            <h3 class="label">Pas de connexion</h3>
+            <p class="value" id="PasDeConnexion" onclick="typeN('PasDeConnexion')"></p>
+  
+        </div>
+        <div class="box">
+            <h3 class="label">Incompatibilités isolées</h3>
+            <p class="value" id="IncompIsolées" onclick="typeN('IncompIsolées')"></p>
+
+        </div>
+        </section>
+      </section>
+      <div class="footer">
+        <div class="bluerect"></div>
+        <div class="greenrect"></div>
+        <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+      </div>
+    </div>  
+    </div>
+
+      <div class="printSelection">
+        <div class="header">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>   
+          <h3>Recapitulatif général</h3>
+          <div class="greenLitRec"></div>
+        </div>
+        <div class="bigbox">
+            <h3 class="label">AVANCEMENT INSTALLATIONS</h3>
+            <p class="value" id="avInstallations" onclick="typeP('avInstallations')"></p>
+
+        </div>
+        <div class="footer">
+          <div class="bluerect"></div>
+          <div class="greenrect"></div>
+          <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        </div>
+      </div>
+
+      <div class="printSelection">        
+        <div class="header">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>   
+          <h3>Recapitulatif général</h3>
+          <div class="greenLitRec"></div>
+        </div>
+        <div class="bigbox">
+            <h3 class="label">AVANCEMENT VISITES TECHNIQUES</h3>
+            <p class="value" id="avVisitesTechniques" onclick="typeP('avVisitesTechniques')"></p>
+
+        </div>
+        <div class="footer">
+          <div class="bluerect"></div>
+          <div class="greenrect"></div>
+          <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        </div>
+      </div>
+
+      <div class="printSelection">   
+        <div class="header">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>   
+          <h3>Recapitulatif général</h3>
+          <div class="greenLitRec"></div>
+        </div>
+        <div class="bigboxred">
+            <h3 class="label">TAUX DE PERTE</h3>
+            <p class="value" id="tauxDePerte" onclick="typeP('tauxDePerte')"></p>
+
+        </div>
+        <div class="footer">
+          <div class="bluerect"></div>
+          <div class="greenrect"></div>
+          <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        </div> 
+      </div>  
+
+    </section>
+    <section id="Nmlogements">
+      <div class="printSelection">
+        <div class="header">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>   
+          <h3>Nombre de logements équipés par mois</h3>
+          <div class="greenLitRec"></div>
+        </div>
+        <section id="graph">
+          <div class="point-editor">
+            <button id="editBtn">Edit</button>
+            <div id="pointList" class="point-list">
+              <div id="point1" onclick="selectPoint('point1')">
+                jour:<input type="number" class="x"   step="1"> mois:<input type="number" class="m"  min="1" max="12" step="1"> valeur:<input type="number" class="y" min="0">
+              </div>
+              <div id="point2" onclick="selectPoint('point2')">
+                jour:<input type="number" class="x"  step="1"> mois:<input type="number" class="m" min="1" max="12" step="1"> valeur:<input type="number" class="y" min="0">
+              </div>
+              <div id="point3" onclick="selectPoint('point3')">
+                jour:<input type="number" class="x"   step="1"> mois:<input type="number" class="m" min="1" max="12" step="1"> valeur:<input type="number" class="y" min="0">
+              </div>
+              <div id="point4" onclick="selectPoint('point4')">
+                jour:<input type="number" class="x"  step="1"> mois:<input type="number" class="m" min="1" max="12" step="1"> valeur:<input type="number" class="y" min="0">
+              </div>
+              <div id="point5" onclick="selectPoint('point5')">
+                jour:<input type="number" class="x"   step="1"> mois:<input type="number" class="m" min="1" max="12" step="1"> valeur:<input type="number" class="y" min="0">
+              </div>
+              <div id="point6" onclick="selectPoint('point6')">
+                jour:<input type="number" class="x"   step="1"> mois:<input type="number" class="m" min="1" max="12" step="1"> valeur:<input type="number" class="y" min="0">
+              </div>              
+            </div>
+          </div>
+          <canvas id="graphique"></canvas>
+        </section>
+        <div class="footer">
+          <div class="bluerect"></div>
+          <div class="greenrect"></div>
+          <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        </div>
+      </div>
+      
+      <div class="printSelection">  
+        <div class="header">
+          <h2>REPORTING HEBDOMADAIRE INSTALLATION THERMOSTATS CONNECTES</h2>   
+          <h3>Nombre de logements équipés par mois</h3>
+          <div class="greenLitRec"></div>
+        </div>
+        <section id="tableau">
+        <div class="titletab">Résidences en cours</div>
+        <p id="m1" class="editable" title="Double-click to edit" onclick="type('m1')"></p>
+        <p id="m2" class="editable" title="Double-click to edit" onclick="type('m2')"></p>
+        <p id="m3" class="editable" title="Double-click to edit" onclick="type('m3')"></p>
+        <p id="m4" class="editable" title="Double-click to edit" onclick="type('m4')"></p>
+        <p id="m5" class="editable" title="Double-click to edit" onclick="type('m5')"></p>
+        <p id="m6" class="editable" title="Double-click to edit" onclick="type('m6')"></p>
+        <p id="m7" class="editable" title="Double-click to edit" onclick="type('m7')"></p>
+        <p id="m8" class="editable" title="Double-click to edit" onclick="type('m8')"></p>
+        <p id="m9" class="editable" title="Double-click to edit"onclick="type('m9')"></p>
+        <p id="m10" class="editable" title="Double-click to edit" onclick="type('m10')"></p>
+        <p id="m11" class="editable" title="Double-click to edit" onclick="type('m11')"></p>
+        <p id="m12" class="editable" title="Double-click to edit" onclick="type('m12')"></p>
+        <p id="m13" class="editable" title="Double-click to edit" onclick="type('m13')"></p>
+        <p id="m14" class="editable" title="Double-click to edit" onclick="type('m14')"></p>
+        <p id="m15" class="editable" title="Double-click to edit" onclick="type('m15')"></p>
+        <p id="m16" class="editable" title="Double-click to edit" onclick="type('m16')"></p>
+        <p id="m17" class="editable" title="Double-click to edit" onclick="type('m17')"></p>
+        </section>
+        <button id="printBtn">enregistrer et imprimer</button>
+        <div class="footer">
+          <div class="bluerect"></div>
+          <div class="greenrect"></div>
+          <img src="Emmet2.png" class="Emmet" alt="Emmet Logo">
+        </div>
+      </div>  
+    </section>
+    </div>
+</body>   
+</html>

@@ -1,0 +1,702 @@
+
+
+*{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  padding:0;
+  margin:0;
+  box-sizing:border-box;
+}
+*.dark{
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    background-color:#051424 ;
+    color:white;
+}
+.top .header{
+    display: none;
+}
+.Emmet{
+    
+    width:200px;
+    height:100px;
+}
+.top .Emmet{
+    margin-right:1300px;
+    margin-bottom: -53px;
+}
+#Nmlogements .Emmet{
+    margin-left: 1300px;
+}
+#Nmlogements{
+margin-top: 40px; /* Adds space above the section */
+  page-break-inside: avoid;
+}
+#recap{
+    page-break-inside: avoid;
+    break-inside: avoid;
+
+}
+#NmLogements .miniTitle{
+    margin-top: 20px;
+}
+
+.top{
+    text-align: center;
+    border:none;
+}
+
+.top .title1{
+    background-color:#324f9e;
+    font-size: large;
+    color:white;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+.top .title2{
+    background-color:#58af81;
+    font-size: large;
+    width:100%;
+    padding-top:20px;
+    padding-bottom:20px;
+    color:white;
+
+}
+
+.top .title3{
+    color:#324f9e;
+    font-size:xx-large;
+    margin-top: 100px;
+    margin-bottom:-250px;
+    padding:none;
+}
+
+
+
+
+
+
+
+.box{
+     text-align: center;
+    justify-content: center;
+    margin:20px;
+}
+
+#red{
+    text-align: center;
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    margin-bottom: 20px;
+
+}
+
+#red .label{
+    background-color: red;
+    color: white;
+    padding:20px;
+    margin:none;
+    width: 400px;
+    
+}
+
+#green{
+    text-align: center;
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#green .label{
+    background-color:#58af81;
+    padding:20px;
+    margin:none;
+    color:white;
+    width: 400px;
+}
+
+#blue{
+    text-align: center;
+    display: flex;
+    gap:50px;
+    justify-content: center; 
+    margin-top: 50px;
+    margin-bottom: 20px;  
+}
+
+#blue .label{
+    background-color: #324f9e;
+    padding:20px;
+    margin:none;
+    color:white;
+    width: 400px;
+}
+/*point editor*/
+.point-editor{
+    margin-left: 900px;
+}
+#editBtn{   
+    width:300px;
+    height:30px;
+    border-radius: 5%;
+    margin-bottom: 0;
+    border:3px solid #324f9e;
+    color:#324f9e;
+}
+
+#editBtn:hover{
+    color:white;
+    background-color:#324f9e;
+    box-shadow:#324f9e;
+}
+input{
+    width:50px;
+    background-color:white;
+    border:none;
+    color:#324f9e;
+    text-align: center;
+}
+.point-list div{
+    background-color:#324f9e;
+    color:white;
+    border:3px solid #324f9e;
+    width:300px;
+    margin-left:161px;
+    
+}
+
+
+#graph{
+    text-align:center;
+    height:100vh;
+    min-height:400px;
+    width:100%;
+    min-width: 700px;
+    max-width: 100%;
+    margin:20px auto;
+}
+#graphique{
+    height:100%;
+    width:100%;
+    margin:0 auto;
+}
+
+#blue .value{
+    padding:20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    color:#324f9e;
+    background-color: #dbe8f8;
+    width: 400px;
+    font-size: 3rem;
+}
+
+#red .value{
+    padding:20px;
+    padding-top: 40px;
+    padding-bottom:40px;
+    color:#c10001;
+    background-color:#fcdbdc;
+    width: 400px;
+    font-size: 3rem;
+}
+
+#green .value{
+    padding:20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    color:#58af81;
+    background-color:#dbf2d1;
+    width: 400px;
+    font-size: 3rem;
+}
+
+.miniTitle{
+    padding-right: 60px;
+    padding-top:20px;
+    padding-bottom: 20px;
+    background-color: #324f9e;
+    color:white;
+}
+
+.bigbox{
+    text-align: center;
+    justify-content: center;
+    margin:20px;
+}
+
+.bigbox .value{
+
+    background-color: #dbe8f8;
+    color:#324f9e;
+    font-size:6rem;
+    text-align: center;
+    padding: 200px;
+}
+canvas{
+    max-width: 100%;
+    height:auto;
+}
+
+.bigbox .label{
+    padding:40px;
+    background-color: #324f9e;
+    color:white;
+    font-size: xx-large;
+}
+
+.bigboxred .label{
+    padding:40px;
+    background-color:#c10001;
+    color:white;
+    font-size: xx-large;
+
+}
+.bigboxred .value{
+    padding:200px;
+    background-color:#fcdbdc;
+    color:#c10001;
+    font-size: 6rem;
+    text-align: center;
+
+}
+.bigboxred{
+     text-align: center;
+    justify-content: center;
+    margin:20px;
+}
+
+
+
+
+#tableau{
+    margin-left:40px;
+}
+#tableau .titletab{
+    margin-top:50px;
+    font-size:xx-large;
+    padding:20px;
+    background-color: #58af81;
+    width:500px;
+    color:white;
+}
+#tableau p{
+    font-size: medium;
+    padding:20px;
+    margin:3px;
+    background-color:#f2f3f3;
+    width:500px;
+    color:black;
+    margin-left: 0px;;
+}
+.editable {
+  padding: 2px 4px;
+  cursor: pointer; /* shows the hand */
+  transition: background-color 0.3s;
+}
+
+.editable:hover {
+  background-color: #58af81; /* subtle highlight */
+}
+
+.editable::after {
+  content: "✏️"; /* little pencil */
+  opacity: 0.3;
+  font-size: 0.8em;
+  margin-left:10px;
+}
+.editable:focus::after {
+  content: "";
+}
+
+.editable:hover::after {
+  opacity: 1; /* make pencil more visible on hover */
+}
+.logo{
+    width:200px;
+    height: auto;
+    cursor: pointer;
+    margin-left:1250px;
+    margin-top: -102px;
+    margin-bottom: -50px;
+}
+
+
+
+/* The switch - the box around the slider */
+.switch {
+  display: block;
+  --width-of-switch: 3.5em;
+  --height-of-switch: 2em;
+  /* size of sliding icon -- sun and moon */
+  --size-of-icon: 1.4em;
+  /* it is like a inline-padding of switch */
+  --slider-offset: 0.3em;
+  position: relative;
+  width: var(--width-of-switch);
+  height: var(--height-of-switch);
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #f4f4f5;
+  transition: .4s;
+  border-radius: 30px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: var(--size-of-icon,1.4em);
+  width: var(--size-of-icon,1.4em);
+  border-radius: 20px;
+  left: var(--slider-offset,0.3em);
+  top: 50%;
+  transform: translateY(-50%);
+  background: linear-gradient(40deg,#ff0080,#ff8c00 70%);
+  ;
+ transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #303136;
+}
+
+input:checked + .slider:before {
+  left: calc(100% - (var(--size-of-icon,1.4em) + var(--slider-offset,0.3em)));
+  background: #303136;
+  /* change the value of second inset in box-shadow to change the angle and direction of the moon  */
+  box-shadow: inset -3px -2px 5px -2px #8983f7, inset -10px -4px 0 0 #a3dafb;
+}
+
+
+/*button details new*/
+button {
+ appearance: none;
+ background-color: transparent;
+ border:3px solid #1A1A1A;
+ border-radius:50%;
+ box-sizing: border-box;
+ color: #3B3B3B;
+ cursor: pointer;
+ display: inline-block;
+ font-family: Roobert,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+ font-size: 16px;
+ font-weight: 600;
+ line-height: normal;
+ margin:0;
+ margin-top: 10px;
+ margin-bottom: 10px;
+ height:50px ;
+ width: 50px;
+ outline: none;
+ text-align: center;
+ text-decoration: none;
+ transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+ user-select: none;
+ -webkit-user-select: none;
+ touch-action: manipulation;
+ will-change: transform;
+}
+
+button:disabled {
+ pointer-events: none;
+}
+
+button:hover {
+ color: #fff;
+ background-color: #1A1A1A;
+ box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+ transform: translateY(-2px);
+}
+
+button:active {
+ box-shadow: none;
+ transform: translateY(0);
+}
+
+
+.up{
+    border:3px solid #58af81;
+    color:#58af81;
+}
+.up:hover{
+    color:#dbf2d1;
+    background-color: #58af81;
+    box-shadow: #58af81;
+}
+.down{
+    border:3px solid #c10001;
+    color:#c10001;
+}
+.down:hover{
+    color:#fcdbdc;
+    background-color: #c10001;
+    box-shadow: #c10001;
+}
+.bluerect{
+    width:99%;
+    height:40px;
+    background-color:#324f9e;
+}
+.greenrect{
+    width:83%;
+    height:20px;
+    background-color:#58af81;
+}
+.footer .Emmet{
+    margin-left:1300px;
+    margin-bottom: 200px;
+}
+.header h2{
+    margin-top:50px;
+    width:100%;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    color:white;
+    background-color: #58af81;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.header h3{
+    width:60%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color:white;
+    background-color: #324f9e;
+    margin-top: 20px ;
+    text-align:left;
+    padding-left: 20px;
+}
+.header .greenLitRec{
+    width:40%;
+    height: 20px;
+    background-color: #58af81;
+}
+.bigthingy{
+    margin-left:1000px;
+    padding: none;
+    margin-top: -500px;
+    height:900px;
+}
+.footer{
+    margin-top: 40px;
+    display: block;
+    clear:both;
+    bottom:0;
+}
+.header{
+    display:block;
+    clear:both;
+    top:0;
+}
+#printBtn{
+    width:200px;
+    height:100px;
+    margin-left: 1000px;
+    margin-top: -500px;
+    border-radius: 10%;
+}
+@media print{
+    @page{
+        size:A4 landscape;
+     /* scale down 90% */
+        transform-origin: top left;
+        margin:10mm;
+    }
+    .editable::after {
+    content: "";
+    }
+    .point-editor{
+        display: none;
+    }
+    .printSelection {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-before: always;/* start each on new page */
+    }
+    .bigbox{
+    break-inside: avoid;
+    margin-top: 20px;
+    }
+    .bigboxred{
+    break-inside: avoid;
+    margin-top: 20px;;
+     }
+    .header{
+      page-break-before: always;
+      page-break-after: avoid;
+      break-inside: avoid;
+      top:0;
+    }
+    .footer{
+      page-break-after: always;
+      break-inside: avoid;
+      page-break-before: avoid;
+      position:fixed;
+      bottom:0;
+      margin-bottom: -200px;
+    }
+    #tableau{
+        break-inside: avoid;
+    }
+    .switch, .no-print{
+        display: none;
+    }
+    .smallboxes{
+        break-inside: avoid;
+    }
+    #tableau{
+    margin-left:50px;
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-top: 20px;
+    }
+#tableau .titletab{
+    margin-top:20px;
+    font-size:xx-large;
+    padding:10px;
+    background-color: #58af81;
+    width:500px;
+    color:white;
+}
+#tableau p{
+    font-size: medium;
+    padding:5px;
+    background-color:#f2f3f3;
+    width:500px;
+    color:black;
+    margin-left: 0px;;
+    border:1px solid black;
+}
+button, .no-print{
+    display:none;
+}
+#red{
+    margin-bottom:none;
+}
+#recap #b1{
+    margin-bottom: -50px;
+}
+#red .value, #green .value, #blue .value{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size:2.5rem;
+}
+.bigthingy{
+    margin-top: -500px;
+}
+.title3{
+    padding-top:110px;
+    padding-bottom:110px;
+    padding-left: -1200px;
+}
+.bigboxred .value{
+    padding:220px;
+    text-align: center;
+}
+.bigbox .value{
+    padding:220px;
+    text-align: center;
+}
+.footer .Emmet{
+    margin-top: 0px;
+}
+.top .Emmet{
+    margin-top: 0px;
+}
+
+#blue{
+    margin-top:70px;
+}
+.bigbox .value, .bigboxred .value {
+        max-height: 80vh; /* scale content to viewport height */
+        overflow: hidden;
+    }
+.header .Emmet{
+    margin-top: -100px;
+}
+
+ #graph {
+        /* Define a fixed size for the chart container for printing */
+        height: 55vh !important; /* Use viewport height units for control */
+        min-height: 0 !important; /* Override the large screen min-height */
+        width: 100% !important;
+        margin: 10px auto !important; /* Reduce margin for print */
+        page-break-inside: avoid;
+        margin-top: 20px;
+    }
+
+    #graphique,
+    #graphique canvas {
+        /* Force the chart itself to fill the container */
+        height: 100% !important;
+        width: 100% !important;
+        max-height: none !important;
+        margin-top: 20px; /* Override any max-height restrictions */
+    }
+        #Nmlogements #graph {
+        flex-grow: 1;
+        height: 690px !important;
+        margin-top: 20px;
+    }
+.greenLitRec{
+    height:10px;
+}
+.bluerect{
+    height:20px;
+    width:105%;
+}
+.header h3 {
+
+    font-size: 1.5rem; /* slightly bigger */
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    color: white;
+    background-color: #324f9e;
+    text-align: left; /* keep left aligned */
+  }
+  .header h2 {
+    margin-top: 30px; /* less aggressive */
+    width: 100%;      /* keep full width */
+    font-size: 2rem;  /* make it bigger for print */
+    text-align: center; /* center text */
+    padding-top: 25px;
+    padding-bottom: 25px;
+    color: white;
+    background-color: #58af81;
+  }
+
+#graphique{
+    height:200px;
+}
+}
+
+
